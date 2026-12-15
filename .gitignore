@@ -1,0 +1,10 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+tests/.pytest_work/
+.inoagent_runs/
+build/
+dist/
+*.egg-info/
